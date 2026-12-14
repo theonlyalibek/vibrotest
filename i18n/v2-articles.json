@@ -1,5 +1,26 @@
 [
  {
+  "board": "art-brake-after-replacement.dc.html",
+  "slug": "bet-rul-posle-zameny-tormoznyh-diskov",
+  "date": "2026-12-14",
+  "img": "vt-07",
+  "alt": "Мастер держит тормозной диск с суппортом",
+  "h1": [
+   "Поменяли диски, а руль всё равно бьёт: что проверяют после замены",
+   "Тежегіш дискілерін ауыстырғаннан кейін руль әлі дірілдейді: нені тексереді"
+  ],
+  "cat": [
+   "Тормоза",
+   null
+  ],
+  "min": 3,
+  "svc": [
+   "svc-brakes.dc.html",
+   "svc-vibrostand.dc.html",
+   "art-tormoza.dc.html"
+  ]
+ },
+ {
   "board": "art-stabilizator.dc.html",
   "slug": "stuchat-stoyki-stabilizatora",
   "date": "2026-11-20",
